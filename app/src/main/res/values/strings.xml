@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HTML Wallpaper</string>
+    <string name="wallpaper_label">HTML Wallpaper</string>
+    <string name="wallpaper_description">Hình nền động chạy từ file HTML bạn chọn</string>
+</resources>
